@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.invoicechief.app",
+      "sha256_cert_fingerprints": [
+        "82:4D:11:81:62:02:0B:0A:37:EE:F1:C0:70:FD:9D:EE:B5:36:DE:55:B0:6B:2C:81:A8:C0:CA:EB:4B:7C:C8:4D",
+        "2C:15:B7:23:DB:57:A0:E3:E3:CD:AB:DF:33:A2:5B:EC:86:B5:E4:5F:D6:BD:49:31:EB:35:2B:5B:DC:94:AA:77"
+      ]
+    }
+  }
+]

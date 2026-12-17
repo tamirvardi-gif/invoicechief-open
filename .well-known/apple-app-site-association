@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "MF4GCF9P7W.com.invoicechief.app"
+        ],
+        "components": [
+          {
+            "/": "/continue*",
+            "comment": "InvoiceChief email verification continue link"
+          }
+        ]
+      }
+    ]
+  }
+}
